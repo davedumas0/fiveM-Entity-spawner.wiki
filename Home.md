@@ -5,3 +5,5 @@ and player can "move" objects in the map(other players can see the movement)
 player can rotate obj in all 3 axis 
 player can delete obj
 player can set obj collision
+
+to open this menu use the f6 key
