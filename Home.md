@@ -6,4 +6,4 @@ player can rotate obj in all 3 axis
 player can delete obj
 player can set obj collision
 
-to open this menu use the f6 key
+to open this menu use the f7 key
